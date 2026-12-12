@@ -1,0 +1,8 @@
+{
+  "scope": "从指定字节偏移读取标识符、十进制整数、带转义的双引号串及单字节标点，跳过行注释。非 ASCII 有效码点按标识符处理，未实现完整 K 词法。",
+  "domain": "单字节 0 到 255 的有效 token 与失败位置保留。",
+  "mutant": [
+    "    else if first < 32 || first == 127 { return false; }",
+    "    else if first < 34 || first == 127 { return false; }"
+  ]
+}
